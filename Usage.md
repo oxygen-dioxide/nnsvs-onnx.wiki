@@ -36,7 +36,7 @@ Run export_onnx.bat. Input the location of your voicebank (the **folder** contai
 ### write enunux.yaml
 enunux.yaml is the necessary file for ENUNU X phonemizer, similar to arpasing.yaml. It should be located in the same folder with enuconfig.yaml. You can copy enunu.yaml from another voicebank that sings in the same language.
 
-enunux.yaml should contains:
+enunux.yaml should contain:
 - symbols: phoneme definitions. Should contain all the phonemes supported by this voicebank
 - entries: grapheme-to-phoneme dictionary. If you already have ENUNU dict in your voicebank, you can keep this part empty.
 
