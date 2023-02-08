@@ -47,4 +47,4 @@ Here are some examples:
 ### Using this phonemizer with a non-ENUNU voicebank
 To use this phonemizer with a non-ENUNU voicebank, you should have a converted ENUNU voicebank with the method above.
 
-Copy the full folder of your ENUNU voicebank into the destination voicebank, making it a subfolder, and rename it to "enunux". You can delete all the .pth and .joblib file to reduce size.
+Copy the full folder of your ENUNU voicebank into the destination voicebank as a subfolder, and rename it to "enunux". You can delete all the .pth and .joblib file to reduce size.
