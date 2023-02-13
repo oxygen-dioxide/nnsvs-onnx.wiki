@@ -8,7 +8,7 @@ Planned features:
 - [X] Enunu timelag and duration inference in ONNX
 - [X] Builtin timing corrector (functioning like https://github.com/UtaUtaUtau/enunu_timing_corrector)
 - [X] Multi-syllable language support
-- [ ] Phoneme redirection and combination. Some singing synthesizers may use a different dictionary than Enunu's. Voicebank developers can define a dictionary that redirects phonemes output from the Enunu timing model to Diffsinger format.
+- [X] Phoneme redirection and combination. Some singing synthesizers may use a different dictionary than Enunu's. Voicebank developers can define a dictionary that redirects phonemes output from the Enunu timing model to the destination renderer's format.
 
 The C# code of this phonemizer is being developed in this branch: https://github.com/oxygen-dioxide/OpenUtau/tree/nnsvs-onnx
 
@@ -39,6 +39,7 @@ enunux.yaml is the necessary file for ENUNU X phonemizer, similar to arpasing.ya
 enunux.yaml should contain:
 - symbols: phoneme definitions. Should contain all the phonemes supported by this voicebank
 - entries: grapheme-to-phoneme dictionary. If you already have ENUNU dict in your voicebank, you can keep this part empty.
+- redirections: The difference between ENUNU phoneme defination and renderer's phoneme defination. For example, the Diffsinger equivalents of ENUNU's `pau` and `br` are `SP` and `AP`. Multiple-to-one combination is supported.
 
 Here are some examples:
 - [English enunux.yaml](https://github.com/oxygen-dioxide/nnsvs-onnx/blob/main/examples/English/enunux.yaml) 
