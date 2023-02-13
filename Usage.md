@@ -41,8 +41,8 @@ enunux.yaml should contain:
 - entries: grapheme-to-phoneme dictionary. If you already have ENUNU dict in your voicebank, you can keep this part empty.
 
 Here are some examples:
-- [english.enunux.yaml](https://github.com/oxygen-dioxide/nnsvs-onnx/blob/main/english.enunux.yaml) 
-- [japanese.enunux.yaml](https://github.com/oxygen-dioxide/nnsvs-onnx/blob/main/japanese.enunux.yaml)
+- [English enunux.yaml](https://github.com/oxygen-dioxide/nnsvs-onnx/blob/main/examples/English/enunux.yaml) 
+- [Japanese enunux.yaml](https://github.com/oxygen-dioxide/nnsvs-onnx/blob/main/examples/Japanese/enunux.yaml)
 
 ### Using this phonemizer with a non-ENUNU voicebank
 To use this phonemizer with a non-ENUNU voicebank, you should have a converted ENUNU voicebank with the method above.
